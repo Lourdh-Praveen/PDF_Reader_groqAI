@@ -1,0 +1,86 @@
+.chatContent {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    min-height: 100vh;
+    background-color: #f9f9f9;
+    padding: 1px;
+    box-sizing: border-box;
+}
+
+/* Chat messages area */
+.chatMessage {
+    border: 2px solid seagreen;
+    flex-grow: 1;
+    border-radius: 8px;
+    padding: 20px;
+    overflow-y: auto;
+    background-color: black;
+    color: green;
+}
+
+/* Chat input area */
+.chatSearch {
+    border: 2px solid rebeccapurple;
+    border-radius: 12px;
+    padding: 12px;
+    background-color: #fff;
+}
+
+.chatSearch form {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.chatSearch input {
+    flex-grow: 1;
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    outline: none;
+    font-size: 1rem;
+    color: red;
+    background-color: yellow;
+}
+
+.chatSearch input:focus {
+    border-color: rebeccapurple;
+}
+
+.chatSearch button {
+    background-color: rebeccapurple;
+    color: white;
+    border: none;
+    border-radius: 50%;
+    width: 40px;
+    height: 40px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    transition: background-color 0.2s ease;
+}
+
+.chatSearch button:hover {
+    background-color: #673ab7;
+}
+
+.userMsg, .botMsg {
+    padding: 10px;
+    margin: 8px;
+    border-radius: 10px;
+    max-width: 80%;
+    line-height: 1.4;
+
+}
+
+.userMsg {
+    background-color: #dcf8c6;
+    align-self: flex-start;
+}
+
+.botMsg {
+    background-color: #f1f0f0;
+    align-self: flex-start;
+}

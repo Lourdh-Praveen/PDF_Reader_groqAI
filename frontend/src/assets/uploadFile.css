@@ -1,0 +1,33 @@
+.upload-container{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    background-color: black;
+    color: red;
+}
+
+.upload-label {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  padding: 30px;
+  background-color: white;
+  border-radius: 10%;
+  border: 3px dashed green;
+  cursor: pointer;
+  font-size: 20px;
+  font-weight: bold;
+}
+
+.upload-icon{
+    font-size: 80px;
+    margin-bottom: 10px;
+      color: #4a90e2;
+}
+
+.upload-label:hover {
+  border-color: #4a90e2;
+  background-color: #eef6ff;
+}
